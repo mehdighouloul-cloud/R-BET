@@ -1,0 +1,28 @@
+# Render Blueprint — ROYAL BET
+# Deploy: connect this repository in Render and it will read this file.
+services:
+  - type: web
+    name: royal-bet
+    runtime: node
+    plan: free
+    region: frankfurt
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /healthz
+    autoDeploy: true
+    envVars:
+      - key: NODE_VERSION
+        value: 22.23.5
+      - key: NODE_ENV
+        value: production
+      # Optional: set a strong one-time setup key instead of reading it from logs:
+      # - key: ROYALBET_SETUP_KEY
+      #   generateValue: true
+      #
+      # Persistent storage requires a paid instance type + a disk (see README):
+      # - key: ROYALBET_DB
+      #   value: /var/data/royalbet.db
+    # disk:
+    #   name: royalbet-data
+    #   mountPath: /var/data
+    #   sizeGB: 1

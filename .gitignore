@@ -1,0 +1,17 @@
+# ROYAL BET — ignored files
+
+# Dependencies
+node_modules/
+
+# Runtime data: SQLite database, WAL/SHM files and the one-time owner setup key
+data/
+
+# Local secrets / environment overrides
+.env
+.env.*
+
+# Logs and OS files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db

@@ -1,0 +1,16 @@
+{
+  "name": "royal-bet",
+  "version": "2.0.0",
+  "private": true,
+  "description": "ROYAL BET - Arabic virtual-credit prediction platform with private owner administration dashboard",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "check": "node --check server/index.js && node --check server/app.js && node --check server/db.js && node --check server/security.js && node --check server/util.js && node --check public/assets/public.js && node --check public/assets/admin-login.js && node --check public/assets/admin-core.js && node --check public/assets/admin-views-a.js && node --check public/assets/admin-views-b.js && node --check public/assets/admin-app.js"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "license": "UNLICENSED"
+}
